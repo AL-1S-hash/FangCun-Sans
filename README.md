@@ -2,6 +2,8 @@
 
 Medium · 1.0.0 · TrueType
 
+基于975 朦胧黑体 / 975 HazyGo（https://github.com/lxgw/975HazyGo）修改和开发
+
 [下载字体](FangCunSansSC-Medium.ttf?raw=true)
 
 Copyright © 2026 evoa  
